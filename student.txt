@@ -1,0 +1,4 @@
+student management system 
+name:p
+usn:123
+dept:cse
